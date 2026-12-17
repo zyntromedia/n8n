@@ -313,7 +313,7 @@
     "lodash": "catalog:",
     "mammoth": "1.12.1",
     "mime-types": "catalog:",
-    "mongodb": "^6.17.0",
+    "mongodb": "^7.9.0",
     "mysql2": "catalog:",
     "n8n-core": "workspace:*",
     "n8n-nodes-base": "workspace:*",
